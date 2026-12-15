@@ -9,6 +9,7 @@ Each skill is a Markdown instruction file (`SKILL.md`) that an LLM agent can loa
 | Skill | Path | What it does |
 | --- | --- | --- |
 | Mudi 7 SMS | [`skills/mudi-7-sms/SKILL.md`](skills/mudi-7-sms/SKILL.md) | Send SMS text messages through the Mudi 7 with `/usr/bin/sendsms`, check received texts in `/etc/spool/sms/incoming/` right away, and poll every 10-15 minutes until a reply arrives. |
+| Mudi 7 TTL | [`skills/mudi-7-ttl/SKILL.md`](skills/mudi-7-ttl/SKILL.md) | Set up conditional TTL / IPv6 hop-limit 64 handling on the Mudi 7 so tethered traffic leaves the modem with TTL 64 while traceroute keeps working, keep it persistent across reboots and modem reconnects, verify it, and roll it back from the backup. |
 
 ## Key safety rules
 
@@ -24,7 +25,9 @@ Each skill is a Markdown instruction file (`SKILL.md`) that an LLM agent can loa
 .
 ├── README.md
 └── skills/
-    └── mudi-7-sms/
+    ├── mudi-7-sms/
+    │   └── SKILL.md
+    └── mudi-7-ttl/
         └── SKILL.md
 ```
 
