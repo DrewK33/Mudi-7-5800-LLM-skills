@@ -13,6 +13,8 @@ Settings listed as "current" were read from the Mudi on 2026-12-22 and can chang
 | SMS | mudi-7-sms | Sending texts, checking received texts, polling for replies |
 | Power and battery | mudi-7-power-and-battery | USB-C ports, charging, battery, idle timeouts, standby |
 | Safe updates and recovery | mudi-7-safe-updates-and-recovery | Package rules, the opkg upgrade breakage, firmware, reset |
+| Speed and connection troubleshooting | mudi-7-speed-and-connection-troubleshooting | Slow downloads or uploads, drops, telling local links from the cellular link |
+
 ## Rules for every skill
 - **Never run `opkg upgrade`** on the Mudi 7. On 2026-12-10 it broke GL.iNet's admin backend. `opkg update` plus installing specific packages is fine.
 - **Never switch SIM slots** or change cellular settings casually. Switching SIMs drops the home internet.
