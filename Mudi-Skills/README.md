@@ -8,6 +8,7 @@ Settings listed as "current" were read from the Mudi on 2026-12-22 and can chang
 | --- | --- | --- |
 | Connect and check status | mudi-7-connect-and-status | SSH from a LAN computer, admin pages, firmware, uptime, read-only status checks |
 | Ethernet port LAN vs WAN | mudi-7-ethernet-port | The single Ethernet port, currently a LAN port |
+| AdGuard Home and DNS | mudi-7-adguard-and-dns | Turning AdGuard Home off or on, where DNS goes, DNS over Tailscale |
 ## Rules for every skill
 - **Never run `opkg upgrade`** on the Mudi 7. On 2026-12-10 it broke GL.iNet's admin backend. `opkg update` plus installing specific packages is fine.
 - **Never switch SIM slots** or change cellular settings casually. Switching SIMs drops the home internet.
