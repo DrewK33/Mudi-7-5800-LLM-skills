@@ -10,6 +10,7 @@ Settings listed as "current" were read from the Mudi on 2026-12-22 and can chang
 | Ethernet port LAN vs WAN | mudi-7-ethernet-port | The single Ethernet port, currently a LAN port |
 | AdGuard Home and DNS | mudi-7-adguard-and-dns | Turning AdGuard Home off or on, where DNS goes, DNS over Tailscale |
 | Tailscale and exit node | mudi-7-tailscale-exit-node | Tailscale on the Mudi, exit node, remote LAN access |
+| SMS | mudi-7-sms | Sending texts, checking received texts, polling for replies |
 ## Rules for every skill
 - **Never run `opkg upgrade`** on the Mudi 7. On 2026-12-10 it broke GL.iNet's admin backend. `opkg update` plus installing specific packages is fine.
 - **Never switch SIM slots** or change cellular settings casually. Switching SIMs drops the home internet.
